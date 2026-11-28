@@ -1,0 +1,7 @@
+@"
+.venv/
+.env
+__pycache__/
+*.pyc
+uv/
+"@ | Out-File -Encoding utf8 .gitignore
